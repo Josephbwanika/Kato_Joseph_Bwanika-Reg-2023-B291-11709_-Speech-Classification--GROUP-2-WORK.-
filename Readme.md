@@ -28,7 +28,7 @@ It demonstrates the full workflow of an applied machine learning project:
 | File                                        | Description                                                                                                  |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
 | `Speech Classification.ipynb`               | Main Jupyter Notebook containing code for dataset generation, preprocessing, model training, and evaluation. |
-| `Speech_Classification_Report_Updated.docx` | Detailed academic report explaining dataset, model architecture, experimental results, and conclusions.      |
+| `Speech_Classification_Report_Updated.pdf` | Detailed academic report explaining dataset, model architecture, experimental results, and conclusions.      |
 | `README.md`                                 | Documentation file providing project overview, setup instructions, and author information.                   |
 
 ---
@@ -111,3 +111,4 @@ Exploratory analysis (using PCA and t-SNE) demonstrated well-separated class clu
 3. Execute all notebook cells sequentially to reproduce results and plots.
 
 ---
+
